@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soham Singh | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">SS</div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <p class="hero__greeting">Hi, I'm</p>
+      <h1 class="hero__name">Soham Singh</h1>
+      <h2 class="hero__title">Computer Science Student & Developer</h2>
+      <p class="hero__desc">Passionate about building cool things with code. Currently pursuing B.Tech in Computer Science, always learning and growing.</p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero__blob"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title">About Me</h2>
+      <div class="about__grid">
+        <div class="about__image">
+          <div class="about__avatar">
+            <img src="profile.jpg.jpeg" alt="Soham Singh" />
+          </div>
+        </div>
+        <div class="about__text">
+          <p>I'm <strong>Soham Singh</strong>, a Computer Science student with a passion for technology and problem-solving. I completed my schooling from <strong>Ryan International School, Greater Noida</strong>, scoring <strong>85% in Class 12th</strong>, and I'm currently pursuing my B.Tech with a CGPA of <strong>6.5</strong>.</p>
+          <p>Beyond academics, I'm an avid <strong>football player</strong> ⚽ — the game has taught me teamwork, discipline, and how to perform under pressure. I bring that same energy to everything I build.</p>
+          <p>I enjoy exploring web development, solving DSA problems, and turning ideas into real projects. Always open to collaborating on something exciting.</p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__number">85%</span>
+              <span class="stat__label">Class 12th</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">6.5</span>
+              <span class="stat__label">CGPA</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">⚽</span>
+              <span class="stat__label">Football</span>
+            </div>
+          </div>
+          <a href="#" class="btn btn--primary" download>Download CV</a>
+          <div class="about__interests">
+            <span>⚽ Football</span>
+            <span>💻 Coding</span>
+            <span>🎵 Music</span>
+            <span>📖 Reading</span>
+            <span>🎮 Gaming</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <h2 class="section__title">Skills</h2>
+      <div class="skills__grid">
+        <div class="skill-card">
+          <div class="skill-card__icon">🌐</div>
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML / CSS / JavaScript</li>
+            <li>React.js</li>
+            <li>Responsive Design</li>
+            <li>Bootstrap / Tailwind</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card__icon">⚙️</div>
+          <h3>Backend & DSA</h3>
+          <ul>
+            <li>Python / C++</li>
+            <li>Node.js / Express</li>
+            <li>Data Structures & Algorithms</li>
+            <li>MySQL / MongoDB</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card__icon">🛠️</div>
+          <h3>Tools & Others</h3>
+          <ul>
+            <li>Git / GitHub</li>
+            <li>VS Code</li>
+            <li>Linux Basics</li>
+            <li>Problem Solving</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section section--alt" id="education">
+    <div class="container">
+      <h2 class="section__title">Education</h2>
+      <div class="education__timeline">
+
+        <div class="edu-card fade-in">
+          <div class="edu-card__icon">🎓</div>
+          <div class="edu-card__body">
+            <span class="edu-card__year">2024 – Present</span>
+            <h3>Bachelor of Technology — Computer Science</h3>
+            <p class="edu-card__school">University Name, Greater Noida</p>
+            <p class="edu-card__detail">Current CGPA: <strong>6.5</strong> · Actively improving through projects and competitive programming.</p>
+          </div>
+        </div>
+
+        <div class="edu-card fade-in">
+          <div class="edu-card__icon">🏫</div>
+          <div class="edu-card__body">
+            <span class="edu-card__year">Completed 2024</span>
+            <h3>Class 12th — Science (PCM + CS)</h3>
+            <p class="edu-card__school">Ryan International School, Greater Noida</p>
+            <p class="edu-card__detail">Scored <strong>85%</strong> in CBSE Board Examinations.</p>
+          </div>
+        </div>
+
+        <div class="edu-card fade-in">
+          <div class="edu-card__icon">📚</div>
+          <div class="edu-card__body">
+            <span class="edu-card__year">Completed 2022</span>
+            <h3>Class 10th</h3>
+            <p class="edu-card__school">Ryan International School, Greater Noida</p>
+            <p class="edu-card__detail">Strong foundation in Mathematics and Science.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section__title">Projects</h2>
+      <div class="projects__grid">
+
+        <article class="project-card">
+          <div class="project-card__image" style="background: linear-gradient(135deg, #6c63ff, #3ecfcf);">
+            <span class="project-card__emoji">🌐</span>
+          </div>
+          <div class="project-card__body">
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive portfolio showcasing my skills, projects, and journey as a developer. Built with clean HTML, CSS, and JavaScript.</p>
+            <div class="project-card__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--primary">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--outline">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__image" style="background: linear-gradient(135deg, #f7971e, #ffd200);">
+            <span class="project-card__emoji">📝</span>
+          </div>
+          <div class="project-card__body">
+            <h3>To-Do List App</h3>
+            <p>A simple yet functional task manager with add, edit, delete features and local storage persistence.</p>
+            <div class="project-card__tags">
+              <span>JavaScript</span><span>LocalStorage</span><span>CSS</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--primary">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--outline">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__image" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
+            <span class="project-card__emoji">🎮</span>
+          </div>
+          <div class="project-card__body">
+            <h3>Mini Game Collection</h3>
+            <p>A collection of browser-based mini games including Tic-Tac-Toe and Rock-Paper-Scissors built with vanilla JavaScript.</p>
+            <div class="project-card__tags">
+              <span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--primary">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--outline">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--alt" id="contact">
+    <div class="container">
+      <h2 class="section__title">Get In Touch</h2>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <p>Have a project in mind, want to collaborate, or just want to say hi? I'd love to hear from you!</p>
+          <div class="contact__links">
+            <a href="mailto:sohamsingh@email.com" class="contact__link">
+              <span>📧</span> sohamsingh@email.com
+            </a>
+            <a href="https://github.com/sohamsingh" target="_blank" rel="noopener" class="contact__link">
+              <span>🐙</span> github.com/sohamsingh
+            </a>
+            <a href="https://linkedin.com/in/sohamsingh" target="_blank" rel="noopener" class="contact__link">
+              <span>💼</span> linkedin.com/in/sohamsingh
+            </a>
+            <a href="#" class="contact__link">
+              <span>📍</span> Greater Noida, India
+            </a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form__group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form__group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          <p class="form__status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Designed & Built by <strong>Soham Singh</strong> · Greater Noida, India · <span id="year"></span></p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
